@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>personal portfolio website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="logo1.png" class="logo">
+                <ul id="sidemenu">
+                    
+                    <li><a href="C:\portfolio\index(main).html">Home</a></li>
+                    <li><a href="C:\portfolio\about(2nd page).html">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="C:\portfolio\portfolio(3rd page).html">Portfolio</a></li>
+                    <li><a href="C:\portfolio\contact(4th page).html">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closeMenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openMenu()"></i>
+            </nav>
+            <div class="header-text">
+                <br>
+                <p>Student</p>
+                <h1>Hi,I'm <span>Sihari</span><br>from Sri Lanka</h1>
+            </div>
+        </div>
+    </div>
+    <!--about-->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="col1">
+                    <img src="pp.jpg">
+                </div>
+                <div class="col2">
+                    <h1 class="subTitle">About Me</h1>
+                    <p>
+
+                    </p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-l" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('Education')">Education</p>
+                    </div>
+                    <div class="tab-contents active" id="skills">
+                        <ul>
+                            <li><span>UI/UX</span><br>designing web/app interfaces</li>
+                            <li><span>Programming</span><br>Python, C</li>
+                            <li><span>Graphic Design</span><br>Canva, Figma</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="Education"> 
+                        <ul>
+                            <li><span>A/L's</span><br>Sanghamiththa College,Galle(2021-2023)</li>
+                            <li><span>B.Sc(Hons) in IT and Management(Undergraduate)</span><br>University of Moratuwa(-present)</li>
+                        </ul>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+    var tablinks=document.getElementsByClassName("tab-links");
+    var tabcontents=document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for (tablink of tablinks){
+            tablink.classList.remove("active-l");
+        }
+        for (tabcontent of tabcontents){
+            tabcontent.classList.remove("active");
+        }
+        event.currentTarget.classList.add("active-l");
+        document.getElementById(tabname).classList.add("active");
+    }
+</script>
+<script>
+    var sidemenu=document.getElementById("sidemenu");
+    function openMenu(){
+        sidemenu.style.right = "0";
+    }
+    function closeMenu(){
+        sidemenu.style.right = "-200px";
+    }
+</script>
+</body>
+</html>
